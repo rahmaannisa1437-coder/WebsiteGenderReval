@@ -1,0 +1,42 @@
+body{
+    background:#eee;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+/* ukuran sama seperti gambar */
+.invitation{
+    width:288px;
+    height:583px;
+
+    background-image:url("kalender.png");
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+
+    position:relative;
+}
+
+/* teks lokasi */
+.location{
+    position:absolute;
+    bottom:95px;
+    width:100%;
+    text-align:center;
+    font-size:10px;
+    color:#b89b73;
+}
+
+/* tombol map */
+.map-btn{
+    position:absolute;
+    bottom:60px;
+    left:50%;
+    transform:translateX(-50%);
+    width:200px;
+    height:28px;
+    background:#c5a57a;
+    border-radius:6px;
+}

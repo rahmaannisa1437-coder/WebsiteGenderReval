@@ -1,0 +1,122 @@
+/* Reset */
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+display:flex;
+justify-content:center;
+font-family:serif;
+background:#e8dcc6;
+}
+
+/* Mobile container */
+.mobile-container{
+width:100%;
+max-width:390px;
+min-height:100vh;
+position:relative;
+padding-bottom:80px;
+}
+
+/* Background */
+.bg{
+position:absolute;
+width:100%;
+height:100%;
+object-fit:cover;
+z-index:-1;
+}
+
+/* Card */
+.card{
+background:#b8966b;
+margin:20px;
+padding:20px;
+border-radius:20px;
+text-align:center;
+color:white;
+position:relative;
+}
+
+/* Ribbon */
+.ribbon{
+width:70px;
+position:absolute;
+top:-10px;
+}
+
+.ribbon.left{
+left:-10px;
+}
+
+.ribbon.right{
+right:-10px;
+}
+
+/* Title */
+.title{
+font-size:28px;
+font-style:italic;
+margin-bottom:10px;
+}
+
+/* Text */
+.desc{
+font-size:12px;
+line-height:1.5;
+margin-bottom:15px;
+}
+
+.desc.small{
+font-size:11px;
+}
+
+/* Images */
+.img-main{
+width:90%;
+border-radius:15px;
+margin:10px 0;
+}
+
+.second{
+margin-top:5px;
+}
+
+/* Name */
+.name{
+font-size:20px;
+letter-spacing:2px;
+margin-top:10px;
+}
+
+/* Navbar */
+.navbar{
+position:fixed;
+bottom:0;
+width:100%;
+max-width:390px;
+background:#5a4028;
+display:flex;
+justify-content:space-around;
+align-items:center;
+padding:12px 0;
+border-radius:15px 15px 0 0;
+}
+
+/* Nav item */
+.nav-item{
+color:white;
+font-size:20px;
+cursor:pointer;
+}
+
+/* Home button center */
+.home{
+background:#b8966b;
+padding:12px;
+border-radius:50%;
+margin-top:-20px;
+}

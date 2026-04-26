@@ -1,0 +1,104 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  height: 100vh;
+  font-family: serif;
+}
+
+/* Container mobile */
+.mobile-container {
+  width: 100%;
+  max-width: 390px;
+  height: 100vh;
+  position: relative;
+  text-align: center;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center; /* semua ke tengah vertikal */
+  align-items: center;
+}
+
+/* Background image */
+.bg-image {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  top: 0;
+  left: 0;
+  z-index: -1;
+}
+
+/* Teddy */
+.teddy {
+  width: 120px;
+  position: absolute;
+  top: 90px;
+}
+
+.left {
+  left: 1px;
+}
+
+.right {
+  right: 1px;
+}
+
+/* Turunkan tulisan Baby Shower */
+.title {
+  margin-bottom: 3px;
+  transform: translateY(35px); /* sebelumnya 15px, sekarang lebih turun */
+}
+
+.baby {
+  font-size: 45px;
+  letter-spacing: 2px;
+}
+
+.shower {
+  font-size: 40px;
+  font-style: italic;
+  margin-top: -5px;
+}
+
+/* Envelope */
+.envelope {
+  width: 160px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.envelope img{
+width:80px;
+display:block;
+margin:10px auto;
+}
+
+.envelope:hover {
+  transform: scale(1.05);
+}
+
+/* Button */
+.open-btn {
+  margin-top: 40px;
+  padding: 12px 28px;
+  border: none;
+  border-radius: 20px;
+  background-color: #B69A70;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+/* Fade animation */
+.fade-out {
+  opacity: 5;
+  transition: 0.5s;
+}

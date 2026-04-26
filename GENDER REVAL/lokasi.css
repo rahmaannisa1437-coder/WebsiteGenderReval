@@ -1,0 +1,113 @@
+body{
+margin:0;
+font-family:Arial;
+background:#d9cdb9;
+display:flex;
+justify-content:center;
+min-height:100vh;
+}
+
+/* container mobile */
+.mobile-container{
+width:100%;
+max-width:441px;
+background:#e9e5df;
+padding:20px 15px 90px;
+}
+
+/* card */
+.card{
+background:#b99364;
+border-radius:20px;
+padding:30px 20px;
+text-align:center;
+color:white;
+position:relative;
+}
+
+/* pita */
+.pita{
+width:100%;
+margin:10px 0;
+}
+
+.pita-top{
+margin-bottom:15px;
+}
+
+.pita-bottom{
+margin-top:20px;
+}
+
+/* title */
+h1{
+font-family:cursive;
+margin-bottom:10px;
+}
+
+/* description */
+.desc{
+font-size:13px;
+color:#f3eee7;
+margin-bottom:15px;
+}
+
+/* warna dress code */
+.color-palette{
+display:flex;
+justify-content:center;
+gap:10px;
+margin-bottom:20px;
+}
+
+.color-palette span{
+width:20px;
+height:20px;
+border-radius:50%;
+display:inline-block;
+}
+
+.c1{background:#f3efe7;}
+.c2{background:#c8bda0;}
+.c3{background:#bcd4a5;}
+.c4{background:#d8c2a4;}
+.c5{background:#f0d9c8;}
+
+h2{
+font-family:cursive;
+margin-bottom:15px;
+}
+
+/* gambar ballroom */
+.image-box{
+margin-bottom:15px;
+}
+
+.image-box img{
+width:100%;
+border-radius:12px;
+}
+
+/* navbar */
+.bottom-nav{
+position:fixed;
+bottom:15px;
+left:50%;
+transform:translateX(-50%);
+width:90%;
+max-width:441px;
+background:#5a3d20;
+display:flex;
+justify-content:space-around;
+padding:12px;
+border-radius:12px;
+color:white;
+font-size:20px;
+}
+
+.home{
+background:white;
+color:#5a3d20;
+padding:6px 10px;
+border-radius:50%;
+}

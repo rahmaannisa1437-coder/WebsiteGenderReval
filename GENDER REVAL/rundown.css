@@ -1,0 +1,114 @@
+body{
+background:#d7c7af;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+font-family:Arial;
+}
+
+.container{
+width:288px;
+height:583px;
+background:#f3eee7;
+padding:20px;
+box-sizing:border-box;
+position:relative;
+}
+
+h1{
+text-align:center;
+color:#c7a067;
+font-style:italic;
+margin-bottom:15px;
+}
+
+.schedule{
+background:#b69363;
+border-radius:15px;
+padding:25px 10px;
+position:relative;
+}
+
+/* garis timeline */
+
+.schedule::before{
+content:"";
+position:absolute;
+left:52px;
+top:20px;
+bottom:20px;
+width:2px;
+background:#3a2a1a;
+}
+
+.timeline-item{
+display:grid;
+grid-template-columns:40px 20px 1fr;
+align-items:start;
+margin-bottom:30px;
+}
+
+/* icon */
+
+.icon{
+font-size:20px;
+color:black;
+}
+
+/* dot */
+
+.line-dot{
+width:10px;
+height:10px;
+background:black;
+border-radius:50%;
+margin-top:5px;
+margin-left:-2px;
+}
+
+/* text */
+
+.text .time{
+font-size:11px;
+font-weight:bold;
+}
+
+.text h4{
+margin:2px 0;
+font-size:13px;
+}
+
+.text p{
+font-size:10px;
+margin:0;
+max-width:140px;
+}
+
+/* bottom menu */
+
+.menu{
+position:absolute;
+bottom:20px;
+left:50%;
+transform:translateX(-50%);
+width:220px;
+height:40px;
+background:#5b3d21;
+border-radius:6px;
+display:flex;
+justify-content:space-around;
+align-items:center;
+color:white;
+}
+
+.home{
+background:#c7a067;
+width:40px;
+height:40px;
+border-radius:50%;
+display:flex;
+align-items:center;
+justify-content:center;
+margin-top:-20px;
+}
